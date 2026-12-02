@@ -1,0 +1,19 @@
+{
+  "id": "polariscode",
+  "name": "PolarisCode",
+  "author": "WeiyangPro",
+  "description": "PolarisCode is a quiet, fast code and text editor built with Rust, GPUI and Ely components. One native window holds the explorer, tabs, Git, SSH/SFTP remote workspaces, SQL and a database workbench, with local-first settings, themes and glass.",
+  "category": "dev",
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/WeiyangPro/PolarisCode",
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "previews": [
+    "editor.png",
+    "database.png",
+    "themes.png"
+  ]
+}
